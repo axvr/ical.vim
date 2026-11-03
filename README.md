@@ -2,6 +2,11 @@
 
 [iCalendar](https://en.wikipedia.org/wiki/ICalendar) and [vCard](https://en.wikipedia.org/wiki/VCard) syntax highlighting for Vim/Neovim.
 
+(This Git repository is mirrored to
+[Codeberg](https://codeberg.org/axvr/ical.vim),
+[Sourcehut](https://git.sr.ht/~axvr/ical.vim) and
+[GitHub](https://github.com/axvr/ical.vim).)
+
 
 ## Installation
 
@@ -10,7 +15,7 @@ management solution.  If you don't have a Vim package manager I recommend using
 Vim 8 packages by running the following 2 commands in your shell.
 
 ```sh
-git clone https://github.com/axvr/ical.vim ~/.vim/pack/plugins/start/ical
+git clone https://codeberg.org/axvr/ical.vim ~/.vim/pack/plugins/start/ical
 vim +'helptags ~/.vim/pack/plugins/start/ical/doc/' +q
 ```
 
