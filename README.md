@@ -4,7 +4,7 @@
 
 (This Git repository is mirrored to
 [Codeberg](https://codeberg.org/axvr/ical.vim),
-[Sourcehut](https://git.sr.ht/~axvr/ical.vim) and
+[SourceHut](https://git.sr.ht/~axvr/ical.vim) and
 [GitHub](https://github.com/axvr/ical.vim).)
 
 
