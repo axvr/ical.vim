@@ -1,6 +1,7 @@
 # iCal.vim
 
-[iCalendar](https://en.wikipedia.org/wiki/ICalendar) and [vCard](https://en.wikipedia.org/wiki/VCard) syntax highlighting for Vim/Neovim.
+[iCalendar](https://en.wikipedia.org/wiki/ICalendar) and
+[vCard](https://en.wikipedia.org/wiki/VCard) syntax highlighting for Vim.
 
 (This Git repository is mirrored to
 [Codeberg](https://codeberg.org/axvr/ical.vim),
